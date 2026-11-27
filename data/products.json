@@ -1,0 +1,87 @@
+[
+  {
+    "title": "مطبخ بيج بدون مقابض",
+    "category": "kitchens",
+    "description": "مطبخ زاوية بلون بيج مطفي، أبواب بدون مقابض، جرار جوّا جرار، وشايش بعروق رخام.",
+    "price": "المطبخ من 5500 ₪ شامل الشايش",
+    "featured": true,
+    "images": [
+      "images/0744_10.webp",
+      "images/0743_18.webp",
+      "images/0743_28.webp",
+      "images/0744_34.webp"
+    ]
+  },
+  {
+    "title": "مطبخ أبيض مع خشب طبيعي",
+    "category": "kitchens",
+    "description": "خزاين بيضا مع لمسات خشب، باب بيفتح لفوق، عامود للفرن والمايكرويف وباترينا زجاج.",
+    "price": "",
+    "featured": true,
+    "images": [
+      "images/0741_6.webp",
+      "images/0741_12.webp",
+      "images/0741_16.webp",
+      "images/0741_58.webp",
+      "images/0741_46.webp"
+    ]
+  },
+  {
+    "title": "غرفة نوم مودرن مع تسريحة",
+    "category": "bedrooms",
+    "description": "غرفة كاملة: تخت منجّد، خزانة مع زجاج، تسريحة بمراية وكومودينا. خشب ساندويش وكفالة 10 سنين.",
+    "price": "الغرفة كاملة 7000 ₪ شامل الفرشة والتوصيل",
+    "featured": true,
+    "images": [
+      "images/DL_26.webp",
+      "images/DL_10.webp",
+      "images/DL_3.webp",
+      "images/DL_34.webp"
+    ]
+  },
+  {
+    "title": "خزانة زاوية صحراوي مع باب زجاج",
+    "category": "units",
+    "description": "خزانة زاوية مستغلة بالكامل، لون صحراوي من برا وجوز من جوا، مفصلات سوفت كلوز.",
+    "price": "",
+    "featured": false,
+    "images": [
+      "images/0789_4.webp",
+      "images/0790_30.webp",
+      "images/0790_40.webp"
+    ]
+  },
+  {
+    "title": "وحدة تلفزيون بدون مقابض",
+    "category": "units",
+    "description": "وحدة تلفزيون رمادي مع سطح خشبي، أبواب بدون مقابض ورفوف مفتوحة.",
+    "price": "",
+    "featured": false,
+    "images": [
+      "images/0781_2.webp",
+      "images/0785_6.webp",
+      "images/0785_16.webp"
+    ]
+  },
+  {
+    "title": "وحدة تخزين جوز",
+    "category": "units",
+    "description": "وحدة تخزين متكاملة بخشب الجوز: خزاين طويلة، رف مفتوح وجرارات داخلية.",
+    "price": "",
+    "featured": false,
+    "images": [
+      "images/0788_6.webp"
+    ]
+  },
+  {
+    "title": "مكتبة مع باترينا وخزاين",
+    "category": "units",
+    "description": "مكتبة بخشب داكن مع رفوف مفتوحة وخزاين وجرارات تحت.",
+    "price": "",
+    "featured": false,
+    "images": [
+      "images/0794_10.webp",
+      "images/0793_15.webp"
+    ]
+  }
+]
