@@ -1,0 +1,44 @@
+media:
+  input: images
+  output: images
+  categories: [image]
+
+content:
+  - name: products
+    label: شغلنا (مطابخ، غرف نوم، كنب، خزاين)
+    type: file
+    path: data/products.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: الاسم
+        type: string
+        required: true
+      - name: category
+        label: القسم
+        type: select
+        required: true
+        options:
+          values:
+            - value: kitchens
+              label: مطابخ
+            - value: bedrooms
+              label: غرف نوم
+            - value: sofas
+              label: كنب
+            - value: units
+              label: خزاين ووحدات
+      - name: description
+        label: الوصف
+        type: text
+      - name: price
+        label: السعر (اختياري)
+        type: string
+      - name: images
+        label: الصور (أول صورة هي الغلاف)
+        type: image
+        list: true
+      - name: featured
+        label: يطلع بالأول
+        type: boolean
